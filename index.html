@@ -1,0 +1,3225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICISCCT- 2026 -International Conference on Intelligent Systems, Computing and Communication Technologies</title>
+    <link href="brologo.png" rel="icon">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Crimson+Text:wght@400;600&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Enhanced Professional Color Palette */
+            --primary-color: #1e3a8a;
+            --secondary-color: #1e40af;
+            --accent-color: #f59e0b;
+            --accent-secondary: #d97706;
+            --success-color: #059669;
+            --purple-accent: #7c3aed;
+            --pink-accent: #ec4899;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8fafc;
+            --bg-tertiary: #f1f5f9;
+            --bg-accent: #fef3c7;
+            --bg-glass: rgba(255, 255, 255, 0.1);
+            --border-color: #e2e8f0;
+            --border-accent: #fbbf24;
+            
+            /* Classical About Section Colors */
+            --about-primary: #2c3e50;
+            --about-secondary: #34495e;
+            --about-accent: #8b4513;
+            --about-text: #2f3e46;
+            --about-bg: #fafbfc;
+            --about-border: #d4d4d8;
+            --about-shadow: rgba(0, 0, 0, 0.08);
+            --about-highlight: #f8f9fa;
+            
+            /* Enhanced Gradients */
+            --gradient-primary: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #2563eb 100%);
+            --gradient-secondary: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
+            --gradient-tertiary: linear-gradient(135deg, #059669 0%, #047857 50%, #065f46 100%);
+            --gradient-elegant: linear-gradient(135deg, #1e3a8a 0%, #3730a3 25%, #5b21b6 50%, #7c2d12 75%, #d97706 100%);
+            --gradient-subtle: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            --gradient-highlight: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #d97706 100%);
+            --gradient-purple: linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #c084fc 100%);
+            --gradient-pink: linear-gradient(135deg, #ec4899 0%, #f472b6 50%, #fb7185 100%);
+            --gradient-rainbow: linear-gradient(135deg, #1e3a8a 0%, #7c3aed 25%, #ec4899 50%, #f59e0b 75%, #059669 100%);
+            --gradient-glass: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            
+            /* Enhanced Shadows */
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-gold: 0 20px 40px -5px rgba(245, 158, 11, 0.4);
+            --shadow-blue: 0 20px 40px -5px rgba(30, 58, 138, 0.3);
+            --shadow-purple: 0 20px 40px -5px rgba(124, 58, 237, 0.3);
+            --shadow-pink: 0 20px 40px -5px rgba(236, 72, 153, 0.3);
+            --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            --shadow-about: 0 30px 60px -12px rgba(0, 0, 0, 0.15);
+            
+            /* Classical About Shadows */
+            --shadow-classical: 0 4px 20px rgba(44, 62, 80, 0.12);
+            --shadow-classical-lg: 0 8px 30px rgba(44, 62, 80, 0.15);
+            --shadow-classical-inset: inset 0 2px 4px rgba(0, 0, 0, 0.06);
+        }
+
+        [data-theme="dark"] {
+            --text-primary: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-tertiary: #334155;
+            --bg-accent: #451a03;
+            --bg-glass: rgba(15, 23, 42, 0.1);
+            --border-color: #334155;
+            --border-accent: #92400e;
+            --gradient-subtle: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            --gradient-glass: linear-gradient(135deg, rgba(15,23,42,0.1) 0%, rgba(15,23,42,0.05) 100%);
+            
+            /* Dark mode classical about colors */
+            --about-primary: #e2e8f0;
+            --about-secondary: #cbd5e1;
+            --about-accent: #d4a574;
+            --about-text: #f1f5f9;
+            --about-bg: #1e293b;
+            --about-border: #374151;
+            --about-shadow: rgba(0, 0, 0, 0.3);
+            --about-highlight: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 50%, #e2e8f0 100%);
+            overflow-x: hidden;
+            transition: all 0.3s ease;
+        }
+
+        html[data-theme="dark"] body {
+    	    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+    	    color: var(--text-primary);
+	}
+
+        /* Enhanced Header Image Above Navbar - Responsive */
+        .header-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            position: relative;
+            z-index: 999;
+            margin-bottom: 0;
+            object-fit: cover;
+            border-radius: 0 0 20px 20px;
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Desktop: Large header image */
+        @media (min-width: 10px) {
+            .header-image {
+                height: 160px;
+                object-fit: cover;
+            }
+        }
+
+        /* Tablet: Medium header image */
+        @media (min-width: 768px) and (max-width: 1023px) {
+            .header-image {
+                height: 150px;
+                object-fit: cover;
+            }
+        }
+
+        /* Mobile: Smaller header image */
+        @media (max-width: 767px) {
+            .header-image {
+                height: 120px;
+                object-fit: cover;
+                border-radius: 0 0 15px 15px;
+            }
+        }
+
+        /* Fixed Navbar Alignment - Adjusted for header image */
+        .header {
+            position: fixed;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 40px);
+            max-width: 1200px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(30px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            z-index: 1000;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            animation: headerSlideDown 1s ease-out;
+            box-shadow: var(--shadow-glass);
+        }
+
+        /* Adjust header position when header image is present */
+        .header.with-header-image {
+            position: relative;
+            top: 0;
+            margin-top: 15px;
+        }
+
+        [data-theme="dark"] .header {
+            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+
+        .header.scrolled {
+            background: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow-2xl);
+            transform: translateX(-50%) scale(0.96);
+            border: 1px solid var(--border-accent);
+        }
+
+        [data-theme="dark"] .header.scrolled {
+            background: rgba(15, 23, 42, 0.98);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.8rem 2rem;
+            height: 60px;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: var(--gradient-rainbow);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: logoGlow 4s ease-in-out infinite alternate;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .logo:hover {
+            transform: scale(1.1);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            align-items: center;
+            margin: 0;
+            flex: 1;
+            justify-content: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .nav-menu a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-glass);
+            transition: left 0.5s ease;
+            z-index: -1;
+        }
+
+        .nav-menu a:hover::before {
+            left: 0;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-color);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            bottom: 6px;
+            left: 50%;
+            background: var(--gradient-rainbow);
+            transition: all 0.4s ease;
+            border-radius: 2px;
+        }
+
+        .nav-menu a:hover::after {
+            width: 80%;
+            left: 10%;
+        }
+
+        .nav-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-shrink: 0;
+        }
+
+        /* Enhanced Theme Toggle */
+        .theme-toggle {
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .theme-toggle::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.6s;
+        }
+
+        .theme-toggle:hover {
+            transform: scale(1.2) rotate(360deg);
+            box-shadow: var(--shadow-blue);
+        }
+
+        .theme-toggle:hover::before {
+            left: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 10px;
+            padding: 0.5rem;
+            color: white;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Enhanced Hero Section with Animated Background */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            padding: 120px 5% 5% 5%;
+        }
+
+        /* Animated Background Elements */
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(1px);
+            z-index: 1;
+        }
+
+        /* Floating Particles Animation */
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(2px 2px at 20px 30px, rgba(74, 144, 226, 0.3), transparent),
+                radial-gradient(2px 2px at 40px 70px, rgba(245, 158, 11, 0.4), transparent),
+                radial-gradient(1px 1px at 90px 40px, rgba(124, 58, 237, 0.3), transparent),
+                radial-gradient(1px 1px at 130px 80px, rgba(236, 72, 153, 0.3), transparent),
+                radial-gradient(2px 2px at 160px 30px, rgba(5, 150, 105, 0.3), transparent);
+            background-repeat: repeat;
+            background-size: 200px 100px;
+            animation: particlesFloat 20s linear infinite;
+            z-index: 1;
+        }
+
+        /* Circuit Pattern Animation */
+        .hero-bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                linear-gradient(90deg, rgba(74, 144, 226, 0.1) 1px, transparent 1px),
+                linear-gradient(rgba(74, 144, 226, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: circuitMove 15s linear infinite;
+            z-index: 1;
+        }
+
+        /* Gradient Orbs Animation */
+        .hero-orb-1,
+        .hero-orb-2,
+        .hero-orb-3 {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(40px);
+            animation: orbFloat 8s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        .hero-orb-1 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(74, 144, 226, 0.2) 0%, transparent 70%);
+            top: 10%;
+            right: 10%;
+            animation-delay: 0s;
+        }
+
+        .hero-orb-2 {
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.15) 0%, transparent 70%);
+            bottom: 20%;
+            left: 15%;
+            animation-delay: 2s;
+        }
+
+        .hero-orb-3 {
+            width: 150px;
+            height: 150px;
+            background: radial-gradient(circle, rgba(124, 58, 237, 0.2) 0%, transparent 70%);
+            top: 60%;
+            right: 30%;
+            animation-delay: 4s;
+        }
+
+        /* AI Robot Image Section */
+        .hero-robot {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2;
+            position: relative;
+            opacity: 0;
+            animation: robotSlideIn 2s ease 1s forwards;
+        }
+
+        .robot-container {
+            width: 450px;
+            height: 450px;
+            position: relative;
+            animation: robotFloat 6s ease-in-out infinite;
+            filter: drop-shadow(0 20px 40px rgba(74, 144, 226, 0.3));
+        }
+
+        .robot-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 20px;
+            animation: robotGlow 3s ease-in-out infinite alternate;
+        }
+
+        /* Hero Content - Right Aligned */
+        .hero-content {
+            flex: 1;
+            z-index: 2;
+            position: relative;
+            padding: 0 2rem;
+            text-align: center;
+        }
+
+        /* Reverted Hero Title to Original Styling */
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: heroTitleReveal 2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.5s forwards;
+            text-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+            line-height: 1.2;
+            letter-spacing: -1px;
+            transform: translateY(100px) scale(0.8);
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: heroSubtitleReveal 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1.2s forwards;
+            font-weight: 300;
+            text-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+            letter-spacing: 0.5px;
+            transform: translateY(60px);
+        }
+
+        .hero .date-location {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: heroDateReveal 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) 1.8s forwards;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            transform: translateY(40px);
+        }
+
+        .date-location-item {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 500;
+            position: relative;
+            overflow: hidden;
+            transform: scale(0.9);
+            animation: dateItemScale 1s cubic-bezier(0.34, 1.56, 0.64, 1) 2.2s forwards;
+        }
+
+        .date-location-item:nth-child(2) {
+            animation-delay: 2.4s;
+        }
+
+        .date-location-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.3), transparent);
+            transition: left 0.8s;
+        }
+
+        .date-location-item:hover::before {
+            left: 100%;
+        }
+
+        .date-location-item:hover {
+            background: rgba(255, 255, 255, 0.25);
+            transform: translateY(-8px) scale(1.08);
+            box-shadow: var(--shadow-gold);
+            border-color: var(--accent-color);
+        }
+
+        .date-location-item i {
+            color: var(--accent-color);
+            font-size: 1.1rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: heroButtonsReveal 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) 2.8s forwards;
+            transform: translateY(30px);
+        }
+
+        /* Enhanced Button Styles */
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 25px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.95rem;
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            transform: scale(0.9);
+            animation: buttonScale 1s cubic-bezier(0.34, 1.56, 0.64, 1) 3.2s forwards;
+        }
+
+        .btn:nth-child(2) {
+            animation-delay: 3.4s;
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.15);
+            color: white;
+            border: 2px solid rgba(245, 158, 11, 0.5);
+            backdrop-filter: blur(20px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(245, 158, 11, 0.9);
+            color: var(--text-primary);
+            transform: translateY(-3px) scale(1.05);
+            border-color: var(--accent-color);
+        }
+
+        /* Fully Transparent Register Button with Glow Effects */
+        .btn-register {
+            background: transparent;
+            color: white;
+            border: 2px solid #4a90e2;
+            border-radius: 25px;
+            box-shadow: 0 0 20px rgba(74, 144, 226, 0.3);
+            font-weight: 600;
+            text-shadow: none;
+            position: relative;
+            overflow: visible;
+            animation: registerGlowBlink 2s ease-in-out infinite;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-register::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #4a90e2, #00d4ff, #4a90e2, #00d4ff);
+            border-radius: 25px;
+            z-index: -1;
+            animation: registerBorderGlow 2s linear infinite;
+            opacity: 0.8;
+        }
+
+        .btn-register:hover {
+            background: rgba(74, 144, 226, 0.05);
+            box-shadow: 0 0 40px rgba(74, 144, 226, 0.8);
+            transform: translateY(-2px) scale(1.05);
+            color: #ffffff;
+        }
+
+        /* Background Animation Keyframes */
+        @keyframes particlesFloat {
+            0% {
+                transform: translateY(0px) translateX(0px);
+            }
+            33% {
+                transform: translateY(-20px) translateX(10px);
+            }
+            66% {
+                transform: translateY(-10px) translateX(-5px);
+            }
+            100% {
+                transform: translateY(0px) translateX(0px);
+            }
+        }
+
+        @keyframes circuitMove {
+            0% {
+                transform: translate(0, 0);
+            }
+            100% {
+                transform: translate(50px, 50px);
+            }
+        }
+
+        @keyframes orbFloat {
+            0%, 100% {
+                transform: translateY(0px) translateX(0px) scale(1);
+            }
+            33% {
+                transform: translateY(-30px) translateX(20px) scale(1.1);
+            }
+            66% {
+                transform: translateY(20px) translateX(-15px) scale(0.9);
+            }
+        }
+
+        /* Robot Animations */
+        @keyframes robotSlideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-100px) scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0) scale(1);
+            }
+        }
+
+        @keyframes robotFloat {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(2deg);
+            }
+        }
+
+        @keyframes robotGlow {
+            from {
+                filter: drop-shadow(0 20px 40px rgba(74, 144, 226, 0.3));
+            }
+            to {
+                filter: drop-shadow(0 25px 50px rgba(74, 144, 226, 0.6));
+            }
+        }
+
+        /* Register Button Animations */
+        @keyframes registerGlowBlink {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(74, 144, 226, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(74, 144, 226, 0.8), 0 0 60px rgba(74, 144, 226, 0.4);
+            }
+        }
+
+        @keyframes registerBorderGlow {
+            0% {
+                background: linear-gradient(45deg, #4a90e2, #00d4ff, #4a90e2, #00d4ff);
+            }
+            25% {
+                background: linear-gradient(45deg, #00d4ff, #4a90e2, #00d4ff, #4a90e2);
+            }
+            50% {
+                background: linear-gradient(45deg, #4a90e2, #00d4ff, #4a90e2, #00d4ff);
+            }
+            75% {
+                background: linear-gradient(45deg, #00d4ff, #4a90e2, #00d4ff, #4a90e2);
+            }
+            100% {
+                background: linear-gradient(45deg, #4a90e2, #00d4ff, #4a90e2, #00d4ff);
+            }
+        }
+
+        /* Section Styling with Enhanced Animations */
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 3rem;
+            background: var(--gradient-rainbow);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            position: relative;
+            opacity: 0;
+            transform: translateY(50px);
+            animation: titleReveal 1.2s ease forwards;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 5px;
+            background: var(--gradient-rainbow);
+            border-radius: 3px;
+            animation: underlineGrow 1.2s ease 0.6s forwards;
+            transform-origin: center;
+            scale: 0 1;
+        }
+
+        /* Classical Professional About Section - Complete Redesign */
+        .classical-about-section {
+            background: var(--about-bg);
+            border: 2px solid var(--about-border);
+            border-radius: 0;
+            padding: 4rem 3.5rem;
+            margin: 4rem 0;
+            box-shadow: var(--shadow-classical-lg);
+            position: relative;
+            overflow: visible;
+            opacity: 0;
+            transform: translateY(40px);
+            animation: classicalAboutReveal 1.2s cubic-bezier(0.4, 0, 0.2, 1) 0.3s forwards;
+        }
+
+        /* Classical Header with Elegant Typography */
+        .classical-about-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .classical-about-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: var(--about-primary);
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+            position: relative;
+            line-height: 1.3;
+        }
+
+        .classical-about-subtitle {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.1rem;
+            color: var(--about-secondary);
+            font-style: italic;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        /* Ornamental Dividers */
+        .classical-divider {
+            width: 150px;
+            height: 2px;
+            background: var(--about-accent);
+            margin: 2rem auto;
+            position: relative;
+        }
+
+        .classical-divider::before,
+        .classical-divider::after {
+            content: '';
+            position: absolute;
+            top: -3px;
+            width: 8px;
+            height: 8px;
+            background: var(--about-accent);
+            border-radius: 50%;
+        }
+
+        .classical-divider::before {
+            left: -10px;
+        }
+
+        .classical-divider::after {
+            right: -10px;
+        }
+
+        /* Classical Content Layout */
+        .classical-content-wrapper {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            position: relative;
+        }
+
+        .classical-paragraph {
+            font-family: 'Crimson Text', serif;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            color: var(--about-text);
+            text-align: justify;
+            text-indent: 2rem;
+            margin-bottom: 2rem;
+            padding: 2rem 2.5rem;
+            background: white;
+            border: 1px solid var(--about-border);
+            box-shadow: var(--shadow-classical-inset);
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            opacity: 0;
+            transform: translateX(-20px);
+            animation: classicalParagraphReveal 0.8s ease forwards;
+        }
+
+        [data-theme="dark"] .classical-paragraph {
+            background: var(--about-highlight);
+            border-color: var(--about-border);
+        }
+
+        .classical-paragraph:nth-child(1) { animation-delay: 0.4s; }
+        .classical-paragraph:nth-child(2) { animation-delay: 0.6s; }
+        .classical-paragraph:nth-child(3) { animation-delay: 0.8s; }
+
+        .classical-paragraph::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--about-accent);
+            transform: scaleY(0);
+            transition: transform 0.5s ease;
+            transform-origin: bottom;
+        }
+
+        .classical-paragraph:hover::before {
+            transform: scaleY(1);
+        }
+
+        .classical-paragraph:hover {
+            transform: translateX(8px);
+            box-shadow: var(--shadow-classical);
+            border-color: var(--about-accent);
+        }
+
+        /* Elegant Quote Mark */
+        .classical-paragraph:first-child::after {
+            content: '"';
+            position: absolute;
+            top: -10px;
+            left: 15px;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 4rem;
+            color: var(--about-accent);
+            opacity: 0.3;
+            line-height: 1;
+        }
+
+        /* Classical Statistics or Highlights */
+        .classical-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--about-border);
+        }
+
+        .classical-highlight-item {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--about-highlight);
+            border: 1px solid var(--about-border);
+            transition: all 0.3s ease;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: classicalHighlightReveal 0.6s ease forwards;
+            position: relative;
+        }
+
+        .classical-highlight-item:nth-child(1) { animation-delay: 1.0s; }
+        .classical-highlight-item:nth-child(2) { animation-delay: 1.1s; }
+        .classical-highlight-item:nth-child(3) { animation-delay: 1.2s; }
+
+        .classical-highlight-item:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-classical);
+            border-color: var(--about-accent);
+        }
+
+        .classical-highlight-number {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            color: var(--about-accent);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .classical-highlight-text {
+            font-family: 'Crimson Text', serif;
+            font-size: 0.95rem;
+            color: var(--about-secondary);
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Classical Animations */
+        @keyframes classicalAboutReveal {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes classicalParagraphReveal {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes classicalHighlightReveal {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Enhanced Conference Highlights with Glow Effects */
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .highlight-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(25px);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: var(--shadow-glass);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(60px) rotateX(15deg);
+            animation: highlightCardReveal 1s ease forwards;
+        }
+
+        [data-theme="dark"] .highlight-card {
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+
+        .highlight-card:nth-child(1) { animation-delay: 0.2s; }
+        .highlight-card:nth-child(2) { animation-delay: 0.4s; }
+        .highlight-card:nth-child(3) { animation-delay: 0.6s; }
+        .highlight-card:nth-child(4) { animation-delay: 0.8s; }
+
+        .highlight-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: var(--gradient-rainbow);
+            transform: scaleX(0);
+            transition: transform 0.8s ease;
+        }
+
+        .highlight-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-25px) rotateY(10deg) scale(1.08);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .highlight-card .highlight-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-highlight);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            transition: all 0.6s ease;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .highlight-card:nth-child(2) .highlight-icon {
+            background: var(--gradient-purple);
+        }
+
+        .highlight-card:nth-child(3) .highlight-icon {
+            background: var(--gradient-pink);
+        }
+
+        .highlight-card:nth-child(4) .highlight-icon {
+            background: var(--gradient-tertiary);
+        }
+
+        .highlight-card:hover .highlight-icon {
+            transform: scale(1.3) rotate(20deg);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .highlight-card .highlight-icon i {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .highlight-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .highlight-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* Timeline - Reduced Size */
+        .timeline-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(25px);
+            border-radius: 25px;
+            padding: 3rem 2rem;
+            margin: 4rem 0;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: var(--shadow-glass);
+        }
+
+        [data-theme="dark"] .timeline-container {
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(30, 58, 138, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.05) 0%, transparent 50%);
+            opacity: 0.8;
+        }
+
+        .timeline-horizontal {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+            z-index: 2;
+        }
+
+        .timeline-track {
+            position: relative;
+            height: 6px;
+            background: linear-gradient(90deg, #e2e8f0 0%, var(--accent-color) 50%, #e2e8f0 100%);
+            border-radius: 3px;
+            margin: 2rem 0;
+            overflow: hidden;
+        }
+
+        .timeline-track::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 0;
+            background: var(--gradient-rainbow);
+            border-radius: 3px;
+            animation: timelineProgress 3s ease-out 1s forwards;
+        }
+
+        .timeline-events {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .timeline-event {
+            flex: 1;
+            min-width: 180px;
+            text-align: center;
+            position: relative;
+            opacity: 0;
+            transform: translateY(40px);
+            animation: timelineEventReveal 0.8s ease forwards;
+        }
+
+        .timeline-event:nth-child(1) { animation-delay: 1.2s; }
+        .timeline-event:nth-child(2) { animation-delay: 1.4s; }
+        .timeline-event:nth-child(3) { animation-delay: 1.6s; }
+        .timeline-event:nth-child(4) { animation-delay: 1.8s; }
+        .timeline-event:nth-child(5) { animation-delay: 2.0s; }
+
+        .timeline-dot {
+            width: 16px;
+            height: 16px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            position: relative;
+            border: 3px solid white;
+            box-shadow: var(--shadow-lg);
+            animation: timelineDotPulse 3s ease-in-out infinite;
+        }
+
+        [data-theme="dark"] .timeline-dot {
+            border-color: var(--bg-secondary);
+        }
+
+        .timeline-event-content {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            border-radius: 15px;
+            padding: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-theme="dark"] .timeline-event-content {
+            background: rgba(51, 65, 85, 0.9);
+            border: 1px solid rgba(71, 85, 105, 0.3);
+        }
+
+        .timeline-event-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(245, 158, 11, 0.1), transparent);
+            transition: left 0.8s;
+        }
+
+        .timeline-event-content:hover::before {
+            left: 100%;
+        }
+
+        .timeline-event-content:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: var(--shadow-gold);
+            border-color: var(--accent-color);
+        }
+
+        .timeline-event h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline-event .date {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .timeline-event p {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        /* FIXED: Organizing Committee Section - Enhanced Mobile Image Display */
+        .organizing-committee-container {
+            margin-top: 3rem;
+            width: 100%;
+            min-height: auto;
+            background: var(--bg-primary);
+            padding: 2rem 0;
+        }
+
+        .committee-section {
+            margin-bottom: 4rem;
+            width: 100%;
+            padding: 0 1rem;
+        }
+
+        .committee-section-title {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            position: relative;
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .committee-section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        .patrons-section .committee-section-title::after {
+            background: var(--gradient-primary);
+        }
+
+        .conference-chair-section .committee-section-title::after {
+            background: var(--gradient-purple);
+        }
+
+        .convener-section .committee-section-title::after {
+            background: var(--gradient-tertiary);
+        }
+
+        .coordinators-section .committee-section-title::after {
+            background: var(--gradient-secondary);
+        }
+
+        .technical-section .committee-section-title::after {
+            background: var(--gradient-pink);
+        }
+
+        /* FIXED: Speakers Grid - Optimized for All Devices */
+        .speakers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            justify-content: center;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+        }
+
+        /* FIXED: Speaker Card with Proper Image Display */
+        .speaker-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(25px);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-glass);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            width: 100%;
+            max-width: 320px;
+            margin: 0 auto;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+            will-change: transform;
+        }
+
+        [data-theme="dark"] .speaker-card {
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+
+        .speaker-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: var(--shadow-gold);
+        }
+
+        /* FIXED: Speaker Image Container - Critical Fix for Mobile */
+        .speaker-image {
+            height: 220px;
+            width: 100%;
+            background: var(--gradient-primary);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* FIXED: Speaker Image - Proper Display on All Devices */
+        .speaker-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: fit;
+            object-position: center;
+            transition: transform 0.3s ease;
+            display: block;
+            background: #f0f0f0;
+        }
+
+        /* Fallback for missing images */
+        .speaker-image img[src=""], 
+        .speaker-image img:not([src]), 
+        .speaker-image img[src="demo.jpg"] {
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .speaker-image img[src="demo.jpg"]::after {
+            content: "Photo Coming Soon";
+            color: white;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        .speaker-card:hover .speaker-image img {
+            transform: scale(1.05);
+        }
+
+        .speaker-image::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.4));
+            pointer-events: none;
+        }
+
+        .speaker-content {
+            padding: 1.5rem;
+            position: relative;
+            background: inherit;
+        }
+
+        .speaker-content::before {
+            content: '';
+            position: absolute;
+            top: -3px;
+            left: 1.5rem;
+            right: 1.5rem;
+            height: 4px;
+            background: var(--gradient-rainbow);
+        }
+
+        .speaker-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
+        .speaker-card .position {
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+        }
+
+        .speaker-card .affiliation {
+            color: var(--accent-color);
+            font-weight: 500;
+            font-size: 0.8rem;
+            line-height: 1.2;
+        }
+
+        /* FIXED: Technical Team Cards - Optimized Performance */
+        .technical-team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 3rem;
+            width: 100%;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 1rem;
+        }
+
+        .tech-member-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(25px);
+            border-radius: 15px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: var(--shadow-glass);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            max-width: 300px;
+            margin: 0 auto;
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+            will-change: transform;
+        }
+
+        [data-theme="dark"] .tech-member-card {
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+
+        .tech-member-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gradient-tertiary);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .tech-member-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .tech-member-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .tech-avatar {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-tertiary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            transition: transform 0.3s ease;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .tech-member-card:hover .tech-avatar {
+            transform: scale(1.1) rotate(180deg);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .tech-avatar i {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .tech-member-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
+        .tech-member-card .role {
+            color: var(--success-color);
+            font-weight: 500;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+        }
+
+        /* Track-based Topics Layout */
+        .tracks-container {
+            margin-top: 3rem;
+        }
+
+        .tracks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .track-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(25px);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: var(--shadow-glass);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(40px);
+            animation: trackCardReveal 0.8s ease forwards;
+        }
+
+        [data-theme="dark"] .track-card {
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+
+        .track-card:nth-child(1) {
+            animation-delay: 0.2s;
+            border-top: 4px solid #1e3a8a;
+        }
+
+        .track-card:nth-child(2) {
+            animation-delay: 0.4s;
+            border-top: 4px solid #7c3aed;
+        }
+
+        .track-card:nth-child(3) {
+            animation-delay: 0.6s;
+            border-top: 4px solid #f59e0b;
+        }
+
+        .track-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: var(--gradient-glass);
+            opacity: 0;
+            transition: opacity 0.6s ease;
+            z-index: -1;
+        }
+
+        .track-card:hover::before {
+            opacity: 1;
+        }
+
+        .track-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .track-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .track-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.5s ease;
+        }
+
+        .track-card:nth-child(2) .track-icon {
+            background: var(--gradient-purple);
+        }
+
+        .track-card:nth-child(3) .track-icon {
+            background: var(--gradient-secondary);
+        }
+
+        .track-card:hover .track-icon {
+            transform: scale(1.2) rotate(15deg);
+        }
+
+        .track-icon i {
+            font-size: 1.3rem;
+            color: white;
+        }
+
+        .track-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .track-topics {
+            list-style: none;
+            padding: 0;
+        }
+
+        .track-topics li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            position: relative;
+            padding-left: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .track-topics li:last-child {
+            border-bottom: none;
+        }
+
+        .track-topics li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
+        .track-topics li:hover {
+            color: var(--primary-color);
+            transform: translateX(5px);
+        }
+
+        /* Venue Section with Enhanced Map */
+        .venue-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(25px);
+            border-radius: 25px;
+            padding: 3rem;
+            margin: 4rem 0;
+            box-shadow: var(--shadow-glass);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        [data-theme="dark"] .venue-container {
+            background: rgba(30, 41, 59, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.3);
+        }
+
+        .venue-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(30, 58, 138, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.03) 0%, transparent 50%);
+        }
+
+        .venue-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .venue-info {
+            opacity: 0;
+            transform: translateX(-50px);
+            animation: venueInfoSlide 1s ease 0.3s forwards;
+        }
+
+        .venue-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .venue-address {
+            background: var(--gradient-glass);
+            border-radius: 15px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(20px);
+        }
+
+        [data-theme="dark"] .venue-address {
+            background: rgba(51, 65, 85, 0.3);
+            border: 1px solid rgba(71, 85, 105, 0.3);
+        }
+
+        .venue-address h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            color: var(--accent-color);
+        }
+
+        .venue-address p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--text-secondary);
+        }
+
+        .venue-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .venue-feature {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 0.8rem;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        [data-theme="dark"] .venue-feature {
+            background: rgba(51, 65, 85, 0.5);
+        }
+
+        .venue-feature:hover {
+            background: rgba(245, 158, 11, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .venue-feature i {
+            color: var(--accent-color);
+            font-size: 1rem;
+        }
+
+        .venue-feature span {
+            font-weight: 500;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+        }
+
+        .venue-map {
+            opacity: 0;
+            transform: translateX(50px);
+            animation: venueMapSlide 1s ease 0.6s forwards;
+        }
+
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            border: 3px solid rgba(245, 158, 11, 0.3);
+            transition: all 0.5s ease;
+        }
+
+        .map-container:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-gold);
+            border-color: var(--accent-color);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 350px;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: white;
+            padding: 3rem 2rem 2rem;
+            margin-top: 5rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(30, 58, 138, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(245, 158, 11, 0.1) 0%, transparent 50%);
+        }
+
+        .footer-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .footer-section h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+
+        .footer-section a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: block;
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-color);
+            transform: translateX(5px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.6s ease;
+            margin-bottom: 0;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-10px) scale(1.3) rotate(360deg);
+            box-shadow: var(--shadow-blue);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Enhanced Animations */
+        @keyframes headerSlideDown {
+            from {
+                opacity: 0;
+                transform: translateX(-50%) translateY(-80px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+        }
+
+        @keyframes heroTitleReveal {
+            0% {
+                opacity: 0;
+                transform: translateY(100px) scale(0.8) rotateX(90deg);
+            }
+            50% {
+                opacity: 0.7;
+                transform: translateY(50px) scale(0.9) rotateX(45deg);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1) rotateX(0deg);
+            }
+        }
+
+        @keyframes heroSubtitleReveal {
+            0% {
+                opacity: 0;
+                transform: translateY(60px) scale(0.9);
+                filter: blur(10px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+                filter: blur(0px);
+            }
+        }
+
+        @keyframes heroDateReveal {
+            0% {
+                opacity: 0;
+                transform: translateY(40px) scale(0.8);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes heroButtonsReveal {
+            0% {
+                opacity: 0;
+                transform: translateY(30px) scale(0.8);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes dateItemScale {
+            0% {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes buttonScale {
+            0% {
+                transform: scale(0.9);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.1);
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes logoGlow {
+            from {
+                filter: drop-shadow(0 0 15px rgba(30, 58, 138, 0.4));
+            }
+            to {
+                filter: drop-shadow(0 0 30px rgba(245, 158, 11, 0.6));
+            }
+        }
+
+        @keyframes titleReveal {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes underlineGrow {
+            from {
+                scale: 0 1;
+            }
+            to {
+                scale: 1 1;
+            }
+        }
+
+        @keyframes timelineProgress {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+
+        @keyframes timelineEventReveal {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes timelineDotPulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: var(--shadow-lg);
+            }
+            50% {
+                transform: scale(1.4);
+                box-shadow: var(--shadow-gold);
+            }
+        }
+
+        @keyframes highlightCardReveal {
+            from {
+                opacity: 0;
+                transform: translateY(60px) rotateX(15deg);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) rotateX(0deg);
+            }
+        }
+
+        @keyframes speakerCardReveal {
+            from {
+                opacity: 0;
+                transform: translateY(60px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes techCardReveal {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes trackCardReveal {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes venueInfoSlide {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes venueMapSlide {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-100px);
+            transition: all 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .slide-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(100px);
+            transition: all 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .slide-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        /* FIXED: Enhanced Mobile Responsive Design - Critical Image Fixes */
+        @media (max-width: 768px) {
+            .header {
+                width: calc(100% - 20px);
+                top: 10px;
+            }
+
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--bg-primary);
+                flex-direction: column;
+                padding: 1rem;
+                border-radius: 0 0 15px 15px;
+                border-top: 1px solid var(--border-color);
+                box-shadow: var(--shadow-lg);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: flex;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 120px 1rem 2rem 1rem;
+            }
+
+            .hero-robot {
+                order: 2;
+                margin-top: 2rem;
+            }
+
+            .robot-container {
+                width: 300px;
+                height: 300px;
+            }
+
+            .hero-content {
+                order: 1;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero .date-location {
+                justify-content: center;
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .cta-buttons {
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+            }
+
+            .section {
+                padding: 3rem 1rem;
+            }
+
+            .section-title {
+                font-size: 2.2rem;
+            }
+
+            .classical-about-section {
+                padding: 2.5rem 1.5rem;
+                margin: 2rem 0;
+            }
+
+            .classical-about-title {
+                font-size: 2rem;
+            }
+
+            .classical-paragraph {
+                font-size: 1.1rem;
+                padding: 1.5rem 1rem;
+                text-indent: 1rem;
+            }
+
+            .classical-highlights {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .timeline-events {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .timeline-event {
+                min-width: 100%;
+                max-width: 300px;
+            }
+
+            .venue-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .highlights-grid,
+            .tracks-grid {
+                grid-template-columns: 1fr;
+            }
+
+            /* FIXED: Mobile Organizing Committee Section - Critical Image Fixes */
+            .organizing-committee-container {
+                padding: 1rem 0.5rem;
+                min-height: auto;
+                background: var(--bg-primary);
+            }
+
+            .committee-section {
+                margin-bottom: 3rem;
+                padding: 0 0.5rem;
+            }
+
+            .committee-section-title {
+                font-size: 1.8rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .speakers-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                padding: 0;
+                max-width: 100%;
+            }
+
+            .speaker-card {
+                max-width: 100%;
+                margin: 0 auto;
+                width: 100%;
+            }
+
+            /* CRITICAL: Mobile Image Fix */
+            .speaker-image {
+                height: 250px;
+                min-height: 250px;
+                width: 100%;
+                display: block;
+                position: relative;
+                background: var(--gradient-primary);
+            }
+
+            .speaker-image img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center top;
+                display: block;
+                border: none;
+                outline: none;
+            }
+
+            .speaker-content {
+                padding: 1.2rem;
+                min-height: 120px;
+            }
+
+            .speaker-card h4 {
+                font-size: 1.1rem;
+                margin-bottom: 0.5rem;
+                line-height: 1.3;
+            }
+
+            .speaker-card .position {
+                font-size: 0.85rem;
+                margin-bottom: 0.4rem;
+                line-height: 1.2;
+            }
+
+            .speaker-card .affiliation {
+                font-size: 0.75rem;
+                line-height: 1.2;
+            }
+
+            .technical-team-grid {
+                grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+                gap: 1rem;
+                padding: 0;
+            }
+
+            .tech-member-card {
+                max-width: 100%;
+                margin: 0 auto;
+                padding: 1rem;
+            }
+
+            .tech-member-card h4 {
+                font-size: 1rem;
+                line-height: 1.2;
+            }
+
+            .tech-member-card .role {
+                font-size: 0.75rem;
+                line-height: 1.1;
+            }
+
+            .nav-container {
+                padding: 0.8rem 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .robot-container {
+                width: 250px;
+                height: 250px;
+            }
+
+            .nav-container {
+                padding: 0.6rem 1rem;
+            }
+
+            .timeline-container,
+            .venue-container {
+                padding: 2rem 1rem;
+            }
+
+            .classical-about-section {
+                padding: 2rem 1rem;
+            }
+
+            .classical-about-title {
+                font-size: 1.8rem;
+            }
+
+            .classical-paragraph {
+                font-size: 1rem;
+                padding: 1rem 0.8rem;
+            }
+
+            .btn {
+                padding: 0.8rem 1.5rem;
+                font-size: 0.9rem;
+            }
+
+            /* FIXED: Extra Small Mobile Fixes - Critical Image Display */
+            .organizing-committee-container {
+                padding: 0.5rem 0.25rem;
+            }
+
+            .committee-section {
+                padding: 0 0.25rem;
+            }
+
+            .committee-section-title {
+                font-size: 1.6rem;
+            }
+
+            .speaker-card {
+                border-radius: 15px;
+                margin: 0 auto;
+                max-width: 100%;
+            }
+
+            .speaker-image {
+                height: 220px;
+                min-height: 220px;
+                border-radius: 15px 15px 0 0;
+            }
+
+            .speaker-image img {
+                border-radius: 15px 15px 0 0;
+            }
+
+            .speaker-content {
+                padding: 1rem;
+                border-radius: 0 0 15px 15px;
+            }
+
+            .technical-team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tech-member-card {
+                border-radius: 15px;
+                max-width: 100%;
+            }
+        }
+
+        /* FIXED: Performance Optimizations for Images */
+        .speaker-card,
+        .tech-member-card,
+        .track-card {
+            contain: layout style paint;
+        }
+
+        .speaker-image,
+        .speaker-image img {
+            contain: layout style;
+        }
+
+        /* Ensure images load correctly */
+        .speaker-image img {
+            image-rendering: auto;
+            image-rendering: crisp-edges;
+            image-rendering: -webkit-optimize-contrast;
+        }
+
+        /* Reduce motion for users who prefer it */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        /* Force GPU acceleration for smooth performance */
+        .speaker-card,
+        .tech-member-card,
+        .speaker-image {
+            transform: translateZ(0);
+            backface-visibility: hidden;
+            perspective: 1000px;
+        }
+    </style>
+
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/688ba8bcee33f51926871b79/1j1gom8lr';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    <!--End of Tawk.to Script-->
+</head>
+<body>
+    <!-- Header Image Above Navbar -->
+    <img src="header.jpg" alt="KITS Header" class="header-image">
+
+    <!-- Fixed Navbar -->
+    <header class="header with-header-image" id="header">
+        <nav class="nav-container">
+            <div class="logo">ICISCCT 2026</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="https://kits-cai-ncicdla25.netlify.app" target="_blank">Past Conferences</a></li>
+                <li><a href="paper.html" target="_blank">Paper Submission</a></li>
+                <li><a href="#speakers">Organizing Committee</a></li>
+                <li><a href="#topics">Topics</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section with Animated Background and AI Image -->
+    <section class="hero" id="home">
+        <!-- Animated Background Elements -->
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-orb-1"></div>
+        <div class="hero-orb-2"></div>
+        <div class="hero-orb-3"></div>
+        
+        <div class="hero-robot">
+            <div class="robot-container">
+                <img src="kitsheronew.jpg" alt="KITS" class="robot-image">
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>
+                International Conference<br>
+                on<br>
+                Intelligent Systems, Computing and Communication Technologies
+            </h1>
+            <p class="subtitle">Advancing AI Research for Tomorrow's Innovations</p>
+            <div class="date-location">
+                <div class="date-location-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>February 27th & 28th, 2026</span>
+                </div>
+                <div class="date-location-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Guntur, India</span>
+                </div>
+            </div>
+            <div class="cta-buttons">
+                <a href="#topics" class="btn btn-secondary">
+                    <i class="fas fa-paper-plane"></i>
+                    Submit Paper
+                </a>
+                <a href="#contact" class="btn btn-register">
+                    <i class="fas fa-user-plus"></i>
+                    Register Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classical Professional About Section - Complete Redesign -->
+    <section class="section" id="about">
+        <h2 class="section-title">About the Conference</h2>
+        <div class="classical-about-section">
+            <div class="classical-about-header">
+                <h3 class="classical-about-title">International Conference on Intelligent Systems, Computing and Communication Technologies</h3>
+                <p class="classical-about-subtitle">Fostering Excellence in Research and Innovation</p>
+                <div class="classical-divider"></div>
+            </div>
+
+            <div class="classical-content-wrapper">
+                <div class="classical-paragraph">
+                    The International Conference on Intelligent Systems, Computing and Communication Technologies (ICISCCT) represents a distinguished academic gathering that brings together leading researchers, academicians, industry professionals, and innovators from around the globe. This prestigious conference serves as a premier platform for the exchange and dissemination of cutting-edge research findings, methodologies, and applications in the rapidly evolving domains of artificial intelligence, advanced computing paradigms, and next-generation communication technologies.
+                </div>
+
+                <div class="classical-paragraph">
+                    In an era marked by unprecedented technological advancement, ICISCCT addresses the critical need for interdisciplinary collaboration and knowledge sharing. The conference encompasses a comprehensive spectrum of research areas, including machine learning algorithms, deep learning architectures, natural language processing, computer vision, big data analytics, cloud and edge computing, Internet of Things (IoT), 5G/6G wireless communications, and cyber-physical systems. Through rigorous peer review and scholarly discourse, ICISCCT maintains the highest standards of academic excellence while fostering innovation that addresses real-world challenges.
+                </div>
+
+                <div class="classical-paragraph">
+                    The conference program features keynote presentations by internationally renowned experts, technical paper sessions showcasing original research contributions, panel discussions on emerging trends, and specialized workshops designed to facilitate hands-on learning and professional development. ICISCCT is committed to advancing the frontiers of knowledge in intelligent systems and communication technologies, contributing to the development of sustainable, efficient, and transformative solutions that will shape the future of our digital society.
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- KEYNOTE SPEAKERS Section -->
+
+                <h3 class="section-title">Keynote Speakers</h3>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="demo.jpg" alt="Keynote Speaker" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Will be updated soon . . . </h4>
+                            <div class="position"></div>
+                            <div class="affiliation">INDIA</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- Important Dates Timeline -->
+    <section class="section fade-in" id="dates">
+        <h2 class="section-title">Important Dates</h2>
+        <div class="timeline-container">
+            <div class="timeline-horizontal">
+                <div class="timeline-track"></div>
+                <div class="timeline-events">
+                    <div class="timeline-event">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-event-content">
+                            <h4>Paper Submission</h4>
+                            <div class="date">January 16th, 2026</div>
+                            <p>Submit original research papers</p>
+                        </div>
+                    </div>
+                    <div class="timeline-event">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-event-content">
+                            <h4>Review Results</h4>
+                            <div class="date">January 26th, 2026</div>
+                            <p>Notification of acceptance</p>
+                        </div>
+                    </div>
+                    <div class="timeline-event">
+                        <div class="timeline-event-content">
+                            <h4>Final Submission</h4>
+                            <div class="date">February 6th, 2026</div>
+                            <p>Camera-ready papers due</p>
+                        </div>
+                    </div>
+                    <div class="timeline-event">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-event-content">
+                            <h4>Registration</h4>
+                            <div class="date">February 16th, 2026</div>
+                            <p>Early bird registration ends</p>
+                        </div>
+                    </div>
+                    <div class="timeline-event">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-event-content">
+                            <h4>Conference</h4>
+                            <div class="date">February 27th & 28th, 2026</div>
+                            <p>Two days of presentations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topics of Interest - Track-based System -->
+    <section class="section fade-in" id="topics">
+        <h2 class="section-title">Topics of Interest</h2>
+        <div class="tracks-container">
+            <div class="tracks-grid">
+                <div class="track-card">
+                    <div class="track-header">
+                        <div class="track-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="track-title">Track 1: Intelligent Systems & AI</h3>
+                    </div>
+                    <ul class="track-topics">
+                        <li>Deep Learning</li>
+                        <li>Computer Vision</li>
+                        <li>Natural Language Processing</li>
+                        <li>Big Data Analytics</li>
+                    </ul>
+                </div>
+
+                <div class="track-card">
+                    <div class="track-header">
+                        <div class="track-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h3 class="track-title">Track 2: Computing Technologies</h3>
+                    </div>
+                    <ul class="track-topics">
+                        <li>AI Security</li>
+                        <li>Edge Computing</li>
+                        <li>Quantum Computing</li>
+                    </ul>
+                </div>
+
+                <div class="track-card">
+                    <div class="track-header">
+                        <div class="track-icon">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <h3 class="track-title">Track 3: Communication Technologies</h3>
+                    </div>
+                    <ul class="track-topics">
+                        <li>AI Hardware</li>
+                        <li>Reinforcement Learning</li>
+                        <li>Machine Learning</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FIXED: Enhanced Organizing Committee Section with Proper Image Display -->
+    <section class="section fade-in" id="speakers">
+        <h2 class="section-title">Organizing Committee</h2>
+        <div class="organizing-committee-container">
+            
+            <!-- PATRONS Section -->
+            <div class="committee-section patrons-section">
+                <h3 class="committee-section-title">CHIEF PATRONS</h3>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="chairmansirkits.jpg" alt="Sri K. Subba Rao" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Sri K. Subba Rao</h4>
+                            <div class="position">Chairman</div>
+                            <div class="affiliation">KITS, Guntur</div>
+                        </div>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="secretarysir.jpg" alt="Sri K. Sekhar" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Sri K. Sekhar</h4>
+                            <div class="position">Secretary</div>
+                            <div class="affiliation">KITS, Guntur</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONFERENCE CHAIR Section -->
+            <div class="committee-section conference-chair-section">
+                <h3 class="committee-section-title">PATRONS</h3>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="principal.jpeg" alt="Dr. P. Babu" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Dr. P. Babu</h4>
+                            <div class="position">PRINCIPAL, KITS</div>
+                            <div class="affiliation">KITS, Guntur</div>
+                        </div>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="Director.jpg" alt="Dr. K. Haribabu" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Dr. K. Haribabu</h4>
+                            <div class="position">DIRECTOR - ACADEMICS, KITS</div>
+                            <div class="affiliation">KITS, Guntur</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONVENER Section -->
+            <div class="committee-section convener-section">
+                <h3 class="committee-section-title">CONFERENCE CHAIR</h3>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="hhodsir.jpg" alt="Dr. G. Murali" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Dr. G. Murali</h4>
+                            <div class="position">PROFESSOR & HEAD, DEPARTMENT OF AI & ML</div>
+                            <div class="affiliation">Department of CSE(AI & ML), KITS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONVENER Section -->
+            <div class="committee-section convener-section">
+                <h3 class="committee-section-title">CONVENER</h3>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="Dr. Radha Krishna.jpeg.jpg" alt="Dr. S. Radhakrishnan" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Dr. S. Radhakrishnan</h4>
+                            <div class="position">PROFESSOR, AI & ML</div>
+                            <div class="affiliation">Department of CSE(AI & ML), KITS</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CO-CONVENERS Section -->
+            <div class="committee-section coordinators-section">
+                <h3 class="committee-section-title">CO-CONVENERS</h3>
+                <div class="speakers-grid">
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="harikrishnasir.jpg" alt="Dr. D. Hari Krishna" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Dr. D. Hari Krishna</h4>
+                            <div class="position">Associate Professor</div>
+                            <div class="affiliation">Department of CSE(AI & ML), KITS Guntur</div>
+                        </div>
+                    </div>
+                    <div class="speaker-card">
+                        <div class="speaker-image">
+                            <img src="Dr.Nagendram.png" alt="Dr. S. Nagendram" loading="lazy">
+                        </div>
+                        <div class="speaker-content">
+                            <h4>Dr. S. Nagendram</h4>
+                            <div class="position">Associate Professor</div>
+                            <div class="affiliation">Department of CSE(AI & ML), KITS Guntur</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technical Team Section -->
+            <div class="committee-section technical-section">
+                <h3 class="committee-section-title">Technical Team</h3>
+                <div class="technical-team-grid">
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>JOHN SAIDA MOHAMMAD</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>B. SRAVANTHI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>K. ARCHANA</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>N. VIJAYALAKSHMI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>P. BHARGAVI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>A. SAI PAVANI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>K. BHANU SRI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>E. PADMAVATHI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>CH. KRISHNAVENI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>O. VASAVI</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>VIJAY SREE DHULIPALLA</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                    <div class="tech-member-card">
+                        <div class="tech-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h4>LAKSHMINARAYANA</h4>
+                        <div class="role">Assistant Professor</div>
+                        <div class="role">Department CSE(AI & ML)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Venue Section with Specific Google Maps -->
+    <section class="section fade-in" id="venue">
+        <h2 class="section-title">Venue</h2>
+        <div class="venue-container">
+            <div class="venue-content">
+                <div class="venue-info">
+                    <h3>Conference Location</h3>
+                    <div class="venue-address">
+                        <h4>KITS Guntur</h4>
+                        <p>KKR & KSR Institute of Technology and Sciences<br>
+                        Vinjanampadu, Guntur, 522017<br>
+                        Andhra Pradesh, India</p>
+                    </div>
+                    <div class="venue-features">
+                        <div class="venue-feature">
+                            <i class="fas fa-wifi"></i>
+                            <span>High-Speed WiFi</span>
+                        </div>
+                        <div class="venue-feature">
+                            <i class="fas fa-car"></i>
+                            <span>Parking Available</span>
+                        </div>
+                        <div class="venue-feature">
+                            <i class="fas fa-bed"></i>
+                            <span>Nearby Residency</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="venue-map">
+                    <div class="map-container">
+                       <iframe 
+                                src="https://maps.google.com/maps?q=KITS%20vinjanamapdu&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                                width="100%" 
+                                height="450" 
+                                frameborder="0" 
+                                style="border:0; border-radius: 15px;" 
+                                allowfullscreen>
+                            </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Contact Information</h4>
+                <p><i class="fas fa-envelope"></i> iciscct-26@kitsguntur.ac.in</p>
+                <p><i class="fas fa-phone"></i><a href="https://wa.me/919848508545" target="_blank">+91 9848508545</a></p>
+                <p><i class="fas fa-phone"></i><a href="https://wa.me/919442740749" target="_blank">+91 9442740749</a></p>
+                <p><i class="fas fa-phone"></i><a href="https://wa.me/918179811623" target="_blank">+91 8179811623</a></p>
+                <p><i class="fas fa-map-marker-alt"></i> Guntur, Andhra Pradesh, India</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#about">About Conference</a>
+                <a href="#dates">Important Dates</a>
+                <a href="#speakers">Organizing Committee</a>
+                <a href="#topics">Topics</a>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <a href="#">Paper Templates</a>
+                <a href="#">Submission Guidelines</a>
+                <a href="#">Travel Information</a>
+                <a href="#">Accommodation</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ICISCCT. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Enhanced Theme Toggle
+        const themeToggle = document.querySelector('.theme-toggle');
+        const currentTheme = localStorage.getItem('theme') ? localStorage.getItem('theme') : null;
+
+        if (currentTheme) {
+            document.documentElement.setAttribute('data-theme', currentTheme);
+            if (currentTheme === 'dark') {
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            }
+        }
+
+        themeToggle.addEventListener('click', () => {
+            let theme = document.documentElement.getAttribute('data-theme');
+            if (theme === 'dark') {
+                document.documentElement.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'light');
+                themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+            } else {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+                themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+            }
+        });
+
+        // Enhanced Header Effects
+        let lastScrollTop = 0;
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            if (scrollTop > lastScrollTop && scrollTop > 500) {
+                header.style.transform = 'translateX(-50%) translateY(-200%)';
+                header.style.transition = 'transform 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
+            } else {
+                header.style.transform = 'translateX(-50%) translateY(0)';
+                header.style.transition = 'transform 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
+            }
+            lastScrollTop = scrollTop;
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            icon.className = navMenu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    navMenu.classList.remove('active');
+                    mobileMenuBtn.querySelector('i').className = 'fas fa-bars';
+                }
+            });
+        });
+
+        // FIXED: Optimized Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right').forEach(el => {
+            observer.observe(el);
+        });
+
+        // FIXED: Simplified Timeline Animation
+        const timelineObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const timelineEvents = entry.target.querySelectorAll('.timeline-event');
+                    timelineEvents.forEach((event, index) => {
+                        setTimeout(() => {
+                            event.style.opacity = '1';
+                            event.style.transform = 'translateY(0)';
+                        }, index * 100);
+                    });
+                }
+            });
+        }, { threshold: 0.3 });
+
+        const timelineContainer = document.querySelector('.timeline-container');
+        if (timelineContainer) {
+            timelineObserver.observe(timelineContainer);
+        }
+
+        // FIXED: Image Loading Error Handler
+        document.addEventListener('DOMContentLoaded', function() {
+            const images = document.querySelectorAll('.speaker-image img');
+            images.forEach(img => {
+                img.addEventListener('error', function() {
+                    console.log('Image failed to load:', this.src);
+                    this.style.display = 'none';
+                    const parent = this.parentElement;
+                    parent.style.background = 'var(--gradient-primary)';
+                    parent.innerHTML = '<div style="display: flex; align-items: center; justify-content: center; height: 100%; color: white; font-size: 14px; text-align: center;">Photo<br>Coming Soon</div>';
+                });
+                
+                img.addEventListener('load', function() {
+                    console.log('Image loaded successfully:', this.src);
+                    this.style.opacity = '1';
+                });
+            });
+        });
+
+        // FIXED: Optimized Card Interactions
+        document.querySelectorAll('.speaker-card, .tech-member-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Console welcome message
+        console.log(`
+        🎉 Welcome to ICISCCT 2026! 
+        💬 Tawk.to Chat Widget is integrated
+        🎨 Theme: ${currentTheme || 'light'}
+        📱 Mobile Responsive: ✅ FIXED
+        🖼️ Image Display: ✅ OPTIMIZED
+        ♿ Accessibility: ✅
+        🚀 Performance: ✅ OPTIMIZED
+        `);
+    </script>
+</body>
+</html>
